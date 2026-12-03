@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22C55E,100:0EA5E9&height=220&section=header&text=Umedjon&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Python%20%C3%97%20Next.js&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22C55E,100:0EA5E9&height=220&section=header&text=Umedjon+Nazarov&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Python%20%C3%97%20Next.js&descAlignY=58&descSize=18" width="100%"/>
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=26&duration=3200&pause=1000&color=22C55E&center=true&vCenter=true&width=750&lines=Full-Stack+Developer+%F0%9F%92%BB;Python+%7C+Django+%7C+FastAPI+%F0%9F%90%8D;Next.js+%7C+React+%7C+TypeScript+%E2%9A%9B%EF%B8%8F;Building+Modern+Web+Applications+%E2%9C%A8;Always+Learning+New+Technologies+%F0%9F%8C%B1" />
 
